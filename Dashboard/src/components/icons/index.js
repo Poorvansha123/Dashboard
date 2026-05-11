@@ -1,0 +1,16 @@
+export { default as DashboardIcon } from './DashboardIcon';
+export { default as LeaderboardIcon } from './LeaderboardIcon';
+export { default as OrderIcon } from './OrderIcon';
+export { default as ProductsIcon } from './ProductsIcon';
+export { default as SalesReportIcon } from './SalesReportIcon';
+export { default as MessagesIcon } from './MessagesIcon';
+export { default as SettingsIcon } from './SettingsIcon';
+export { default as SignOutIcon } from './SignOutIcon';
+export { default as UsersIcon } from './UsersIcon';
+export { default as SearchIcon } from './SearchIcon';
+export { default as NotificationIcon } from './NotificationIcon';
+export { default as ExportIcon } from './ExportIcon';
+export { default as ChevronDownIcon } from './ChevronDownIcon';
+export { default as MenuIcon } from './MenuIcon';
+export { default as CloseIcon } from './CloseIcon';
+export { default as LogoIcon } from './LogoIcon';
